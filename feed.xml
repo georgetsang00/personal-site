@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>George Tsang — Blog</title>
+    <link>https://georgetsang.com/blog/</link>
+    <description>Notes and essays by George Tsang</description>
+    <atom:link href="https://georgetsang.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Writing your first post</title>
+      <link>https://georgetsang.com/blog/writing-your-first-post/</link>
+      <description>A starter blog post showing the template.</description>
+      <pubDate>Sat, 20 Aug 2026 00:00:00 GMT</pubDate>
+      <guid>https://georgetsang.com/blog/writing-your-first-post/</guid>
+    </item>
+  </channel>
+</rss>
